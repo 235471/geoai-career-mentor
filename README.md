@@ -37,7 +37,7 @@ Leveraging the strong mathematical and physical background typical of geoscienti
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/geoai-career-mentor.git
+git clone https://github.com/235471/geoai-career-mentor.git
 cd geoai-career-mentor
 ```
 
